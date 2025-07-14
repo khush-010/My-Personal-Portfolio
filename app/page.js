@@ -5,6 +5,7 @@ import About from "@/components/about"
 import Skills from "@/components/skills"
 import Projects from "@/components/projects"
 import Contact from "@/components/contact"
+import CodolioCard from "@/components/codoliocard"
 
 export default function Portfolio() {
   return (
@@ -23,7 +24,9 @@ export default function Portfolio() {
       <section id="skills" className="min-h-screen flex items-center justify-center pt-16 sm:pt-20">
         <Skills />
       </section>
-
+      <section id="codolio" className="min-h-screen flex items-center justify-center bg-gray-900/50 pt-16 sm:pt-20">
+        <CodolioCard />
+      </section>
       <section id="projects" className="min-h-screen flex items-center justify-center bg-gray-900/50 pt-16 sm:pt-20">
         <Projects />
       </section>
